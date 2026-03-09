@@ -15,7 +15,7 @@ https://dev.3snet.info/eventswidget/
 4) Шаг 4: выбирает тему `blue`.
 5) Проверяет, что embed-код (textarea `#code`) сформирован корректно:
    - содержит `widget-active-events`
-   - содержит `theme=blue`
+   - содержит `theme=turquoise`
    - содержит `event_type=10958`
    - содержит корректные `width/height`
 6) Нажимает “Сгенерировать превью” и ждёт завершения генерации по циклу кнопки:
