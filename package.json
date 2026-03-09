@@ -1,0 +1,19 @@
+{
+  "name": "eventswidget-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright E2E test for https://dev.3snet.info/eventswidget/",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report",
+    "postinstall": "playwright install"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^25.4.0",
+    "prettier": "^3.8.1",
+    "typescript": "^5.5.4"
+  }
+}
